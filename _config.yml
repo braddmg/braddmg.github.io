@@ -19,12 +19,9 @@ email: "bradd.mendoza@ucr.ac.cr"
 github: "https://github.com/braddmg"
 linkedin: "https://www.linkedin.com/in/bradd-mendoza-0893a8164/"
 
-# Imágenes: se toman del repositorio github.com/braddmg/images (rama main).
-# Escribí solo el nombre del archivo (ej. "perfil.jpg") o una URL completa.
 images_base: "https://raw.githubusercontent.com/braddmg/images/main/"
-foto: ""   # tu foto para el inicio, ej. "perfil.jpg"
-
-# Menú: cada entrada tiene título en español (es) e inglés (en)
+foto: ""   
+# Menú:
 navigation:
   - {url: "/",               es: "Inicio",        en: "Home"}
   - {url: "/tutoriales/",    es: "Tutoriales",    en: "Tutorials"}
