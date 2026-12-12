@@ -1,0 +1,36 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="page-header">
+    <p class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+      {%- assign words = content | strip_html | number_of_words -%}
+      <span> · {{ words | divided_by: 200 | plus: 1 }} min</span>
+    </p>
+    <h1>{% if page.emoji %}<span class="emoji">{{ page.emoji }}</span> {% endif %}{{ page.title }}</h1>
+    {%- if page.tags.size > 0 -%}
+    <p class="tags">{% for tag in page.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}</p>
+    {%- endif -%}
+  </header>
+
+  <div class="notice" lang="en">
+    This tutorial is written in Spanish.
+    <a href="https://translate.google.com/translate?sl=es&amp;tl=en&amp;u={{ page.url | absolute_url | uri_escape }}" rel="noopener">Read a machine translation {% include icon.html name="arrow" %}</a>
+  </div>
+
+  <div class="content">
+    {{ content }}
+  </div>
+
+  <hr>
+  <nav class="post-nav">
+    {%- if page.previous -%}
+      <a class="prev" href="{{ page.previous.url | relative_url }}"><small><span lang="es">Anterior</span><span lang="en">Previous</span></small>{{ page.previous.title }}</a>
+    {%- else -%}<span></span>{%- endif -%}
+    {%- if page.next -%}
+      <a class="next" href="{{ page.next.url | relative_url }}"><small><span lang="es">Siguiente</span><span lang="en">Next</span></small>{{ page.next.title }}</a>
+    {%- endif -%}
+  </nav>
+  <p><a href="{{ "/tutoriales/" | relative_url }}">← <span lang="es">Todos los tutoriales</span><span lang="en">All tutorials</span></a></p>
+</article>

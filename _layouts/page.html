@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article class="page">
+  {%- if page.title_es or page.title -%}
+  <header class="page-header">
+    <h1>
+      {%- if page.emoji %}<span class="emoji">{{ page.emoji }}</span> {% endif -%}
+      {%- if page.title_en -%}
+        <span lang="es">{{ page.title_es | default: page.title }}</span><span lang="en">{{ page.title_en }}</span>
+      {%- else -%}
+        {{ page.title }}
+      {%- endif -%}
+    </h1>
+    {%- if page.subtitle_es -%}
+    <p class="lead"><span lang="es">{{ page.subtitle_es }}</span><span lang="en">{{ page.subtitle_en }}</span></p>
+    {%- endif -%}
+  </header>
+  {%- endif -%}
+  <div class="content">
+    {{ content }}
+  </div>
+</article>
