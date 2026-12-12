@@ -1,0 +1,15 @@
+---
+title: "Publicaciones"
+title_es: "Publicaciones destacadas"
+title_en: "Selected publications"
+subtitle_es: "Cinco trabajos recientes. La lista completa está en ORCID."
+subtitle_en: "Five recent papers. The full list is on ORCID."
+permalink: /publicaciones/
+---
+{%- for p in site.data.publicaciones limit: 5 -%}
+  {% include paper.html p=p %}
+{%- endfor -%}
+
+<p class="btns">
+  <a class="btn" href="{{ site.orcid }}">{% include icon.html name="orcid" %} <span lang="es">Lista completa en ORCID</span><span lang="en">Full list on ORCID</span> {% include icon.html name="arrow" %}</a>
+</p>
