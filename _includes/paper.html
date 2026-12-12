@@ -1,0 +1,18 @@
+{%- assign p = include.p -%}
+{%- if p.imagen and p.imagen != "" -%}
+  {%- if p.imagen contains "://" -%}{%- assign img = p.imagen -%}{%- else -%}{%- assign img = site.images_base | append: p.imagen -%}{%- endif -%}
+{%- else -%}
+  {%- capture img -%}/assets/img/papers/tema-{{ p.tema | default: "genoma" }}.svg{%- endcapture -%}
+{%- endif -%}
+<div class="paper">
+  <a class="paper-img" href="https://doi.org/{{ p.doi }}" aria-hidden="true" tabindex="-1">
+    <img src="{{ img | relative_url }}" alt="" loading="lazy">
+  </a>
+  <div>
+    <p class="venue">{{ p.anio }} · {{ p.revista }}</p>
+    <h3><a href="https://doi.org/{{ p.doi }}">{{ p.titulo }}</a></h3>
+    <p class="authors">{{ p.autores }}</p>
+    <p class="summary"><span lang="es">{{ p.resumen_es }}</span><span lang="en">{{ p.resumen_en }}</span></p>
+    <a class="doi" href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>
+  </div>
+</div>
