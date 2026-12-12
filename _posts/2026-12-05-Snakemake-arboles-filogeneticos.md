@@ -5,9 +5,9 @@ tags: [snakemake, filogenia]
 description: "Automatizar árboles filogenéticos con un flujo de Snakemake."
 ---
 
-En la práctica de [árboles filogenéticos]({% post_url 2025-09-28-Arboles-filogeneticos %}) corrimos los comandos uno por uno, para un solo archivo. En la vida real casi nunca es así: lo usual es tener muchos genomas, hacer lo mismo con cada uno y al final juntar los resultados.
+En la práctica de [árboles filogenéticos]({{ "/Arboles-filogeneticos/" | relative_url }}) corrimos los comandos uno por uno, para un solo archivo. En la vida real casi nunca es así: lo usual es tener muchos genomas, hacer lo mismo con cada uno y al final juntar los resultados.
 
-En esta práctica vamos a hacer un **árbol del gen 16S rRNA** con los 11 genomas de la práctica de [filogenómica]({% post_url 2024-09-15-Filogenómica-en-Anvio %}) (5 de *Vibrio harveyi*, 5 de *V. campbellii* y el grupo externo, *Aliivibrio fischeri*), y vamos a automatizar todo con [Snakemake](https://snakemake.readthedocs.io/):
+En esta práctica vamos a hacer un **árbol del gen 16S rRNA** con los 11 genomas de la práctica de [filogenómica]({{ "/Filogenomica-en-Anvio/" | relative_url }}) (5 de *Vibrio harveyi*, 5 de *V. campbellii* y el grupo externo, *Aliivibrio fischeri*), y vamos a automatizar todo con [Snakemake](https://snakemake.readthedocs.io/):
 1. **Extraer el 16S** de la base de datos de anvi'o de cada genoma.
 2. **Juntar** los 16S de todos los genomas en un solo archivo.
 3. **Alinear** con MAFFT, **recortar** con trimAl y hacer el **árbol** con IQ-TREE.
@@ -16,7 +16,7 @@ El paso 1 son **trabajos independientes**: sacar el 16S de un genoma no necesita
 
 Al final podrán comparar el árbol del 16S con el árbol de genes de copia única de la práctica de filogenómica.
 
-> **Antes de empezar:** necesitan la carpeta `~/pangenomica/CONTIGS-DBs-FILO` con las 11 bases de datos, que hicimos en el paso 1 de la práctica de [filogenómica]({% post_url 2024-09-15-Filogenómica-en-Anvio %}). No hace falta buscar el 16S: `anvi-run-hmms` ya lo buscó cuando hicimos las bases de datos, porque por defecto corre todos los modelos que trae anvi'o, incluido el del 16S (`Ribosomal_RNA_16S`).
+> **Antes de empezar:** necesitan la carpeta `~/pangenomica/CONTIGS-DBs-FILO` con las 11 bases de datos, que hicimos en el paso 1 de la práctica de [filogenómica]({{ "/Filogenomica-en-Anvio/" | relative_url }}). No hace falta buscar el 16S: `anvi-run-hmms` ya lo buscó cuando hicimos las bases de datos, porque por defecto corre todos los modelos que trae anvi'o, incluido el del 16S (`Ribosomal_RNA_16S`).
 
 # 1. Cómo piensa Snakemake
 Un flujo de Snakemake está hecho de **reglas** (*rules*). Cada regla es un paso y dice:
@@ -313,7 +313,7 @@ El árbol queda en `resultados/arbol_16S.treefile`, y en `resultados/arbol_16S.i
 
 Para discutir:
 - ¿Se separan *V. harveyi* y *V. campbellii* en el árbol del 16S? ¿Con qué soporte?
-- Compárenlo con el árbol de genes de copia única (`arbol_scg.treefile`) de la práctica de [filogenómica]({% post_url 2024-09-15-Filogenómica-en-Anvio %}). ¿Cuál resuelve mejor a estas dos especies? ¿Por qué?
+- Compárenlo con el árbol de genes de copia única (`arbol_scg.treefile`) de la práctica de [filogenómica]({{ "/Filogenomica-en-Anvio/" | relative_url }}). ¿Cuál resuelve mejor a estas dos especies? ¿Por qué?
 - Los *Vibrio* tienen muchas copias del 16S. Vean cuántas tiene un genoma, sacando todas las copias en lugar de solo la mejor:
 
 ```bash

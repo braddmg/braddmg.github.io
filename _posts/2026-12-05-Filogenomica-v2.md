@@ -46,7 +46,7 @@ GCF_037023865.1 E_meliloti_MABNR56
 ```
 La primera columna es el número de acceso del NCBI y la segunda el nombre que le vamos a dar a cada genoma. Los genomas son de los géneros *Rhizobium* (R), *Arminella* (A) y *Martinezella* (M). Los dos últimos son géneros nuevos que se separaron de *Rhizobium*. *Ensifer meliloti* (E) es de otro género de la misma familia y nos va a servir como **grupo externo**.
 
-Descargamos los genomas con `ncbi-genome-download`, igual que en la práctica de [primeros pasos en Unix]({% post_url 2026-10-24-Primeros-pasos-unix-python %}), y los guardamos en la carpeta `Genomes` con el nombre de la segunda columna:
+Descargamos los genomas con `ncbi-genome-download`, igual que en la práctica de [primeros pasos en Unix]({{ "/Primeros-pasos-unix-python/" | relative_url }}), y los guardamos en la carpeta `Genomes` con el nombre de la segunda columna:
 
 ```bash
 conda activate biopython
@@ -66,7 +66,7 @@ done < genomas.txt
 ls Genomes
 ```
 
-Si tienen genomas propios (por ejemplo, los que ensamblaron en la práctica de [control de calidad y ensamblaje]({% post_url 2024-08-21-Control-de-calidad-y-ensamblaje %})), cópienlos a `Genomes` con la extensión `.fasta`:
+Si tienen genomas propios (por ejemplo, los que ensamblaron en la práctica de [control de calidad y ensamblaje]({{ "/Control-de-calidad-y-ensamblaje/" | relative_url }})), cópienlos a `Genomes` con la extensión `.fasta`:
 
 ```bash
 cp *.fasta Genomes
