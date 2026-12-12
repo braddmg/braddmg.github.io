@@ -1,0 +1,54 @@
+# Publicaciones destacadas (máximo 5 en la página).
+# Imagen destacada: subirla al repo github.com/braddmg/images y escribir su nombre en "imagen"
+# (ej. imagen: "fems2025.png"), o pegar una URL completa.
+# Si "imagen" está vacío se muestra una ilustración genérica según "tema" (plasmido, arbol, agua, hormiga, genoma).
+
+- titulo: "Plasmid and integron-associated antibiotic resistance in Escherichia coli isolated from domestic wastewater treatment plants"
+  autores: "<b>Mendoza-Guido B</b>, Rivera-Montero LC, Barrantes K, Chacón L"
+  revista: "FEMS Microbiology Letters"
+  anio: 2025
+  doi: "10.1093/femsle/fnaf041"
+  imagen: ""
+  tema: plasmido
+  resumen_es: "Genomas completos de E. coli multirresistentes de plantas de tratamiento domésticas: la mayoría de los genes de resistencia están en plásmidos, junto a factores de virulencia como ompT y hlyF."
+  resumen_en: "Whole genomes of multidrug-resistant E. coli from domestic treatment plants: most resistance genes sit on plasmids, alongside virulence factors such as ompT and hlyF."
+
+- titulo: "The impact of urban pollution on plasmid-mediated resistance acquisition in Enterobacteria from a tropical river"
+  autores: "<b>Mendoza-Guido B</b>, Barrantes K, Rodríguez C, Rojas-Jimenez K, Arias-Andres M"
+  revista: "Antibiotics 13(11):1089"
+  anio: 2024
+  doi: "10.3390/antibiotics13111089"
+  imagen: ""
+  tema: agua
+  resumen_es: "Cómo la contaminación urbana de un río tropical se relaciona con la adquisición de resistencia mediada por plásmidos en enterobacterias."
+  resumen_en: "How urban pollution in a tropical river relates to plasmid-mediated resistance acquisition in Enterobacteria."
+
+- titulo: "Assessment of antimicrobial resistance genes and pathobiome diversity in domestic wastewater of a tropical country"
+  autores: "Molina-Ospina F, <b>Mendoza-Guido B</b>, Quesada-Gonzalez A, Chacon L, Barrios-Hernandez ML"
+  revista: "Water 17(11):1574"
+  anio: 2025
+  doi: "10.3390/w17111574"
+  imagen: ""
+  tema: genoma
+  resumen_es: "qPCR y metagenómica de una planta de tratamiento doméstica en época seca y lluviosa: más genes de resistencia en el efluente y un posible plásmido conjugativo con resistencia a amonios cuaternarios."
+  resumen_en: "qPCR and metagenomics of a domestic treatment plant across dry and rainy seasons: more resistance genes in the effluent and a putative conjugative plasmid carrying quaternary ammonium resistance."
+
+- titulo: "Draft genome sequences of four potential new species of the genus Bradyrhizobium isolated from root nodules of native legumes in Costa Rican forests"
+  autores: "Fernández-Vargas R, Jiménez-Alpízar S, Leandro-Arce V, <b>Mendoza-Guido B</b>, Rojas-Jiménez K"
+  revista: "Access Microbiology"
+  anio: 2025
+  doi: "10.1099/acmi.0.000990.v3"
+  imagen: ""
+  tema: arbol
+  resumen_es: "Cuatro genomas de Bradyrhizobium de nódulos de leguminosas nativas; ANI y dDDH indican posibles especies nuevas con genes de fijación de nitrógeno y nodulación."
+  resumen_en: "Four Bradyrhizobium genomes from native legume nodules; ANI and dDDH point to potential new species carrying nitrogen-fixation and nodulation genes."
+
+- titulo: "Low diversity and host specificity in the gut microbiome community of Eciton army ants in a Costa Rican rainforest"
+  autores: "<b>Mendoza-Guido B</b>*, Rodríguez-Hernández N*, Ivens ABF, von Beeren C, et al."
+  revista: "Myrmecological News 33:19–34"
+  anio: 2023
+  doi: "10.25849/myrmecol.news_033:019"
+  imagen: ""
+  tema: hormiga
+  resumen_es: "Seis especies simpátricas de hormigas guerreras comparten un microbioma intestinal simple, dominado por pocos simbiontes especializados."
+  resumen_en: "Six sympatric army ant species share a simple gut microbiome dominated by a few specialized symbionts."
