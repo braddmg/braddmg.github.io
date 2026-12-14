@@ -29,7 +29,7 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="logo" href="{{ "/" | relative_url }}">
-      <span class="logo-prompt">$</span> cd ~/bradd<span class="cursor">_</span>
+      <span class="logo-prompt">$</span> cd /home<span class="cursor">_</span>
     </a>
     <div class="header-tools">
       <button class="tool-btn lang-btn" type="button" data-lang-toggle aria-label="Cambiar idioma / Switch language">
@@ -43,7 +43,7 @@
       {%- assign active = false -%}
       {%- if item.url == "/" and page.url == "/" -%}{%- assign active = true -%}
       {%- elsif item.url != "/" and page.url contains item.url -%}{%- assign active = true -%}
-      {%- elsif item.url == "/tutoriales/" and page.collection == "posts" -%}{%- assign active = true -%}
+      {%- elsif item.url == "/scripts/" and page.collection == "posts" -%}{%- assign active = true -%}
       {%- endif -%}
       <a href="{{ item.url | relative_url }}"{% if active %} class="active"{% endif %}><span lang="es">{{ item.es }}</span><span lang="en">{{ item.en }}</span></a>
     {%- endfor -%}

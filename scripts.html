@@ -1,0 +1,18 @@
+---
+title: "Scripts"
+title_es: "Scripts"
+title_en: "Scripts"
+subtitle_es: "Guías prácticas de bioinformática para genómica de procariontes, con código listo para copiar."
+subtitle_en: "Hands-on bioinformatics guides for prokaryotic genomics, with copy-ready code (written in Spanish)."
+permalink: /scripts/
+---
+<ul class="post-list">
+  {%- for post in site.posts -%}
+  <li class="post-item">
+    <span class="emoji">{{ post.emoji | default: "🧬" }}</span>
+    <a class="title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+    {%- if post.description -%}<p class="desc">{{ post.description }}</p>{%- endif -%}
+  </li>
+  {%- endfor -%}
+</ul>

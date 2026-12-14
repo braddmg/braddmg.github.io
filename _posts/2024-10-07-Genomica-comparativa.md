@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Genómica comparativa"
 emoji: "🔬"
 permalink: "/Genomica-comparativa/"

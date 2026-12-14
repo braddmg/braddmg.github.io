@@ -1,6 +1,7 @@
 {%- assign p = include.p -%}
 {%- if p.imagen and p.imagen != "" -%}
-  {%- if p.imagen contains "://" -%}{%- assign img = p.imagen -%}{%- else -%}{%- assign img = site.images_base | append: p.imagen -%}{%- endif -%}
+  {%- assign inicio = p.imagen | slice: 0 -%}
+  {%- if p.imagen contains "://" or inicio == "/" -%}{%- assign img = p.imagen -%}{%- else -%}{%- assign img = site.images_base | append: p.imagen -%}{%- endif -%}
 {%- else -%}
   {%- capture img -%}/assets/img/papers/tema-{{ p.tema | default: "genoma" }}.svg{%- endcapture -%}
 {%- endif -%}

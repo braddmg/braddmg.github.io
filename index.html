@@ -4,7 +4,7 @@ layout: default
 ---
 <section class="hero">
   <div>
-    <p class="kicker">// <span lang="es">genómica evolutiva bacteriana, con un amor especial hacia los plásmidos </span><span lang="en">microbial genomics · plasmids · resistance</span></p>
+    <p class="kicker">// Bacterial evolutionary genomics · plasmidomics · Antimicrobial resistance</p>
     <h1>Bradd Mendoza Guido</h1>
     <p class="role">
       <span lang="es">Investigador  · INISA, Universidad de Costa Rica</span>
@@ -19,7 +19,7 @@ layout: default
       I combine wet-lab work (isolation, conjugation, plasmid curing, MIC assays) with sequencing and bioinformatics.
     </p>
     <div class="btns">
-      <a class="btn" href="{{ "/tutoriales/" | relative_url }}"><span lang="es">Ver tutoriales</span><span lang="en">Browse tutorials</span> {% include icon.html name="arrow" %}</a>
+      <a class="btn" href="{{ "/scripts/" | relative_url }}"><span lang="es">Ver scripts</span><span lang="en">Browse scripts</span> {% include icon.html name="arrow" %}</a>
       <a class="btn ghost" href="{{ "/publicaciones/" | relative_url }}"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a>
       <a class="btn ghost" href="{{ site.orcid }}">{% include icon.html name="orcid" %} ORCID</a>
     </div>
@@ -38,12 +38,10 @@ layout: default
       </g>
       <circle cx="120" cy="120" r="66" fill="none" stroke="var(--border)" stroke-dasharray="2 6" stroke-width="2"/>
       {%- if site.foto and site.foto != "" -%}
-      {%- if site.foto contains "://" -%}{%- assign foto = site.foto -%}{%- else -%}{%- assign foto = site.images_base | append: site.foto -%}{%- endif -%}
+      {%- assign inicio = site.foto | slice: 0 -%}
+      {%- if site.foto contains "://" -%}{%- assign foto = site.foto -%}{%- elsif inicio == "/" -%}{%- assign foto = site.foto | relative_url -%}{%- else -%}{%- assign foto = site.images_base | append: site.foto -%}{%- endif -%}
       <defs><clipPath id="foto-clip"><circle cx="120" cy="120" r="70"/></clipPath></defs>
       <image href="{{ foto }}" x="50" y="50" width="140" height="140" preserveAspectRatio="xMidYMid slice" clip-path="url(#foto-clip)"/>
-      {%- else -%}
-      <text x="120" y="114" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="var(--fg-strong)">pBMG1</text>
-      <text x="120" y="134" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">repA · tra · bla</text>
       {%- endif -%}
     </svg>
   </div>
@@ -51,31 +49,31 @@ layout: default
 
 <p class="seq" aria-hidden="true">5'-<span class="b-a">A</span><span class="b-t">T</span><span class="b-g">G</span><span class="b-a">AA</span><span class="b-c">C</span><span class="b-g">G</span><span class="b-c">C</span><span class="b-a">A</span><span class="b-t">TT</span><span class="b-a">A</span><span class="b-g">G</span><span class="b-c">CACC</span><span class="b-a">A</span><span class="b-c">CC</span><span class="b-a">A</span><span class="b-t">TT</span><span class="b-a">A</span><span class="b-c">CC</span><span class="b-a">A</span><span class="b-c">CC</span><span class="b-a">A</span><span class="b-g">GG</span><span class="b-t">T</span><span class="b-a">AA</span><span class="b-c">C</span><span class="b-g">GG</span><span class="b-t">T</span><span class="b-g">G</span><span class="b-c">C</span><span class="b-g">GGG</span><span class="b-c">C</span><span class="b-t">T</span><span class="b-g">G</span><span class="b-a">A</span><span class="b-c">C</span><span class="b-g">G</span><span class="b-c">C</span><span class="b-g">G</span><span class="b-t">T</span><span class="b-a">A</span><span class="b-c">C</span><span class="b-a">A</span><span class="b-g">GG</span><span class="b-a">AAA</span><span class="b-c">C</span><span class="b-a">A</span><span class="b-c">C</span><span class="b-a">AGAAAAAAGCCCGCACCTGACAGTGCGGGCTTTTTTTTTCGACCAAAGG</span>-3'</p>
 
-<div class="section-title"><h2><span lang="es">Qué hago</span><span lang="en">What I do</span></h2></div>
+<div class="section-title"><h2><span lang="es">Lo que me gusta hacer (o al menos intentarlo)</span><span lang="en">What I like to do (or at least try it)</span></h2></div>
 <div class="grid">
   <div class="card bar-a">
     <span class="emoji">🧫</span>
-    <h3><span lang="es">Plásmidos y EGM</span><span lang="en">Plasmids &amp; MGEs</span></h3>
-    <p lang="es">Replicones, conjugación, integrones y transposones. Cómo se domestican los plásmidos y cuándo se vuelven elementos tipo cromidio.</p>
-    <p lang="en">Replicons, conjugation, integrons and transposons. How plasmids are domesticated and when they become chromid-like elements.</p>
+    <h3><span lang="es">Evolución de plásmidos</span><span lang="en">Plasmid evolution</span></h3>
+    <p lang="es">Intentamos entender cómo los plásmidos evolucionan de forma acoplada (o desacoplada) con sus hospederos. Por ejemplo, aquellos que pasan por un proceso de domesticación y se convierten en segundos cromosomas.</p>
+    <p lang="en">We try to understand how plasmids evolve coupled (or uncoupled) with their hosts. For example, those that go through a domestication process and become second chromosomes.</p>
   </div>
   <div class="card bar-t">
     <span class="emoji">💊</span>
-    <h3><span lang="es">Resistencia antimicrobiana</span><span lang="en">Antimicrobial resistance</span></h3>
-    <p lang="es">Genes de resistencia en enterobacterias, <i>Pseudomonas</i> y comunidades de aguas residuales, bajo el enfoque de Una Salud.</p>
-    <p lang="en">Resistance genes in Enterobacteria, <i>Pseudomonas</i> and wastewater communities, under a One Health approach.</p>
+    <h3><span lang="es">Resistencia a antimicrobianos</span><span lang="en">Antimicrobial resistance</span></h3>
+    <p lang="es">Resistencia a antimicrobianos en bacterias de ambientes naturales y clínicos. ¿Convergen ambos tipos de ambiente en los caminos evolutivos de estas bacterias? Usamos enfoques experimentales y genómicos.</p>
+    <p lang="en">Antimicrobial resistance in bacteria from natural and clinical environments. Do both kinds of environment converge in the evolutionary paths of these bacteria? We use both experimental and genomic approaches.</p>
   </div>
   <div class="card bar-c">
     <span class="emoji">🧬</span>
-    <h3><span lang="es">Genómica y bioinformática</span><span lang="en">Genomics &amp; bioinformatics</span></h3>
-    <p lang="es">Ensamblaje híbrido, anotación, pangenómica, filogenómica y metagenómica, con flujos reproducibles en Snakemake y HPC.</p>
-    <p lang="en">Hybrid assembly, annotation, pangenomics, phylogenomics and metagenomics, with reproducible Snakemake and HPC workflows.</p>
+    <h3><span lang="es">Pipelines bioinformáticos</span><span lang="en">Bioinformatic pipelines</span></h3>
+    <p lang="es">Pipelines bioinformáticos para el análisis de distintos tipos de datos genómicos, y la formación de mis estudiantes en su uso.</p>
+    <p lang="en">Bioinformatic pipelines for genomic analyses of different genomic datasets, and training my students with them.</p>
   </div>
 </div>
 
 <div class="section-title">
-  <h2><span lang="es">Tutoriales recientes</span><span lang="en">Recent tutorials</span></h2>
-  <a href="{{ "/tutoriales/" | relative_url }}"><span lang="es">ver todos →</span><span lang="en">see all →</span></a>
+  <h2><span lang="es">Scripts recientes</span><span lang="en">Recent scripts</span></h2>
+  <a href="{{ "/scripts/" | relative_url }}"><span lang="es">ver todos →</span><span lang="en">see all →</span></a>
 </div>
 <ul class="post-list">
   {%- for post in site.posts limit: 4 -%}

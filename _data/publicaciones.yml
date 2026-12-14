@@ -1,54 +1,55 @@
-# Publicaciones destacadas (máximo 5 en la página).
-# Imagen destacada: subirla al repo github.com/braddmg/images y escribir su nombre en "imagen"
-# (ej. imagen: "fems2025.png"), o pegar una URL completa.
+# Publicaciones destacadas (máximo 5 en la página), en el orden en que se muestran.
+# Imagen destacada: guardarla en assets/img/papers/ y escribir su ruta
+# (ej. imagen: "/assets/img/papers/inch.jpg"); también acepta un nombre del repo
+# github.com/braddmg/images o una URL completa.
 # Si "imagen" está vacío se muestra una ilustración genérica según "tema" (plasmido, arbol, agua, hormiga, genoma).
 
-- titulo: "Plasmid and integron-associated antibiotic resistance in Escherichia coli isolated from domestic wastewater treatment plants"
-  autores: "<b>Mendoza-Guido B</b>, Rivera-Montero LC, Barrantes K, Chacón L"
+- titulo: "Plasmidomics: studying plasmids as ecological entities beyond their hosts"
+  autores: "<b>Mendoza-Guido B</b>, Rojas-Jimenez K"
+  revista: "Microbial Genomics 12(10)"
+  anio: 2026
+  doi: "10.1099/mgen.0.001846"
+  imagen: "/assets/img/papers/plasmidomics.jpg"
+  tema: plasmido
+  resumen_es: "Los plásmidos como entidades ecológicas cuya diversidad responde al ambiente independientemente de sus hospederos, y los retos metodológicos de la plasmidómica: lecturas largas, Hi-C, metaepigenómica y nuevos marcos de clasificación."
+  resumen_en: "Plasmids as ecological entities whose diversity responds to the environment independently of their hosts, and the methodological challenges of plasmidomics: long reads, Hi-C, meta-epigenomics and new classification frameworks."
+
+- titulo: "Beyond plasmid addiction: the role of toxin–antitoxin systems in the selfish behavior of mobile genetic elements"
+  autores: "<b>Mendoza-Guido B</b>, Rojas-Jimenez K"
+  revista: "Journal of Bacteriology 207(10):e00232-25"
+  anio: 2025
+  doi: "10.1128/jb.00232-25"
+  imagen: "/assets/img/papers/toxina-antitoxina.jpg"
+  tema: plasmido
+  resumen_es: "Los sistemas toxina-antitoxina no solo hacen \"adictas\" a las células a sus plásmidos: aseguran la persistencia de muchos elementos genéticos móviles y favorecen su establecimiento como simbiontes moleculares."
+  resumen_en: "Toxin–antitoxin systems do more than make cells \"addicted\" to their plasmids: they secure the persistence of many mobile genetic elements and help establish them as molecular symbionts."
+
+- titulo: "Genomic analysis of IncH plasmids reveals their role as drivers of antimicrobial resistance and adaptive traits in Enterobacterales"
+  autores: "<b>Mendoza-Guido B</b>, Durán-Méndez S, Barrantes K, Rojas-Jimenez K, Chacón L"
   revista: "FEMS Microbiology Letters"
   anio: 2025
-  doi: "10.1093/femsle/fnaf041"
-  imagen: ""
+  doi: "10.1093/femsle/fnaf148"
+  imagen: "/assets/img/papers/inch.jpg"
   tema: plasmido
-  resumen_es: "Genomas completos de E. coli multirresistentes de plantas de tratamiento domésticas: la mayoría de los genes de resistencia están en plásmidos, junto a factores de virulencia como ompT y hlyF."
-  resumen_en: "Whole genomes of multidrug-resistant E. coli from domestic treatment plants: most resistance genes sit on plasmids, alongside virulence factors such as ompT and hlyF."
+  resumen_es: "Análisis de 1308 plásmidos IncH de todo el mundo: subtipos con hospederos preferidos distintos, resistencia a sulfonamidas, amonios cuaternarios, β-lactámicos y aminoglucósidos, y genes adaptativos como el operón ter."
+  resumen_en: "Analysis of 1,308 IncH plasmids worldwide: subtypes with distinct host preferences, resistance to sulfonamides, quaternary ammonium compounds, β-lactams and aminoglycosides, and adaptive genes such as the ter operon."
 
-- titulo: "The impact of urban pollution on plasmid-mediated resistance acquisition in Enterobacteria from a tropical river"
-  autores: "<b>Mendoza-Guido B</b>, Barrantes K, Rodríguez C, Rojas-Jimenez K, Arias-Andres M"
-  revista: "Antibiotics 13(11):1089"
-  anio: 2024
-  doi: "10.3390/antibiotics13111089"
-  imagen: ""
+- titulo: "Genome-resolved metagenomics of a neotropical wastewater treatment plant reveals community-wide metal and biocide-resistance genes and the diversity of phosphate-accumulating and denitrifying bacteria"
+  autores: "<b>Mendoza-Guido B</b>, Castro-Camacho V, Quesada-Gonzalez A, Chacón L, Barrios-Hernandez ML"
+  revista: "International Biodeterioration &amp; Biodegradation 208:106258"
+  anio: 2026
+  doi: "10.1016/j.ibiod.2025.106258"
+  imagen: "/assets/img/papers/genome-resolved.jpg"
   tema: agua
-  resumen_es: "Cómo la contaminación urbana de un río tropical se relaciona con la adquisición de resistencia mediada por plásmidos en enterobacterias."
-  resumen_en: "How urban pollution in a tropical river relates to plasmid-mediated resistance acquisition in Enterobacteria."
+  resumen_es: "Metagenómica resuelta a nivel de genoma de una planta de tratamiento neotropical: genes de resistencia a metales y biocidas en toda la comunidad, y diversidad de bacterias acumuladoras de fosfato y desnitrificantes."
+  resumen_en: "Genome-resolved metagenomics of a neotropical treatment plant: community-wide metal and biocide resistance genes, and the diversity of phosphate-accumulating and denitrifying bacteria."
 
-- titulo: "Assessment of antimicrobial resistance genes and pathobiome diversity in domestic wastewater of a tropical country"
-  autores: "Molina-Ospina F, <b>Mendoza-Guido B</b>, Quesada-Gonzalez A, Chacon L, Barrios-Hernandez ML"
-  revista: "Water 17(11):1574"
+- titulo: "Comprehensive plasmidomic analysis of Helicobacter pylori reveals the potential role of plasmids in pathogenic adaptation and a novel putative toxin–antitoxin system"
+  autores: "<b>Mendoza-Guido B</b>, Romero-Carpio JD, Molina-Castro S"
+  revista: "FEMS Microbiology Letters 372"
   anio: 2025
-  doi: "10.3390/w17111574"
-  imagen: ""
-  tema: genoma
-  resumen_es: "qPCR y metagenómica de una planta de tratamiento doméstica en época seca y lluviosa: más genes de resistencia en el efluente y un posible plásmido conjugativo con resistencia a amonios cuaternarios."
-  resumen_en: "qPCR and metagenomics of a domestic treatment plant across dry and rainy seasons: more resistance genes in the effluent and a putative conjugative plasmid carrying quaternary ammonium resistance."
-
-- titulo: "Draft genome sequences of four potential new species of the genus Bradyrhizobium isolated from root nodules of native legumes in Costa Rican forests"
-  autores: "Fernández-Vargas R, Jiménez-Alpízar S, Leandro-Arce V, <b>Mendoza-Guido B</b>, Rojas-Jiménez K"
-  revista: "Access Microbiology"
-  anio: 2025
-  doi: "10.1099/acmi.0.000990.v3"
-  imagen: ""
-  tema: arbol
-  resumen_es: "Cuatro genomas de Bradyrhizobium de nódulos de leguminosas nativas; ANI y dDDH indican posibles especies nuevas con genes de fijación de nitrógeno y nodulación."
-  resumen_en: "Four Bradyrhizobium genomes from native legume nodules; ANI and dDDH point to potential new species carrying nitrogen-fixation and nodulation genes."
-
-- titulo: "Low diversity and host specificity in the gut microbiome community of Eciton army ants in a Costa Rican rainforest"
-  autores: "<b>Mendoza-Guido B</b>*, Rodríguez-Hernández N*, Ivens ABF, von Beeren C, et al."
-  revista: "Myrmecological News 33:19–34"
-  anio: 2023
-  doi: "10.25849/myrmecol.news_033:019"
-  imagen: ""
-  tema: hormiga
-  resumen_es: "Seis especies simpátricas de hormigas guerreras comparten un microbioma intestinal simple, dominado por pocos simbiontes especializados."
-  resumen_en: "Six sympatric army ant species share a simple gut microbiome dominated by a few specialized symbionts."
+  doi: "10.1093/femsle/fnaf092"
+  imagen: "/assets/img/papers/hpylori.jpg"
+  tema: plasmido
+  resumen_es: "Plasmidoma de H. pylori: 76 plásmidos no redundantes, algunos antes mal clasificados, con proteínas Fic que podrían formar un nuevo sistema toxina-antitoxina, bombas de eflujo y el factor de virulencia VapD."
+  resumen_en: "The H. pylori plasmidome: 76 non-redundant plasmids, some previously misclassified, carrying Fic proteins that may form a novel toxin–antitoxin system, efflux pumps and the virulence factor VapD."

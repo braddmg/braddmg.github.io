@@ -7,7 +7,7 @@
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --radius: 8px;
-  --max: 860px;
+  --max: 1060px;
 }
 [data-theme="dark"] {
   --bg: #16191f; --bg2: #1e2229; --bg3: #262b34;
@@ -28,10 +28,10 @@ html[data-lang="es"] [lang="en"]:not(html),
 html[data-lang="en"] [lang="es"]:not(html) { display: none !important; }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; font-size: 106.25%; }  /* 17px: escala todo lo que usa rem */
 body {
   margin: 0; background: var(--bg); color: var(--fg);
-  font: 16.5px/1.7 var(--sans); -webkit-font-smoothing: antialiased;
+  font: 1.04rem/1.7 var(--sans); -webkit-font-smoothing: antialiased;
   transition: background .2s, color .2s;
 }
 .container { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
@@ -86,7 +86,7 @@ h3 { font-size: 1.1rem; margin: 1.8rem 0 .6rem; }
 .icon { width: 1.05em; height: 1.05em; vertical-align: -.15em; }
 
 /* ---- Hero ---- */
-.hero { display: grid; grid-template-columns: 1fr 230px; gap: 34px; align-items: center; margin-bottom: 2.2rem; }
+.hero { display: grid; grid-template-columns: 1fr 280px; gap: 34px; align-items: center; margin-bottom: 2.2rem; }
 .hero .kicker { font: 500 .85rem var(--mono); color: var(--accent); margin: 0 0 .4rem; }
 .hero h1 { font-size: 2.2rem; margin-bottom: .4rem; }
 .hero .role { color: var(--muted); font-size: 1.02rem; margin: 0 0 1rem; }
@@ -230,6 +230,7 @@ pre code, .highlight code { background: none; border: 0; padding: 0; font-size: 
 .footer-seq { font: 700 .8rem var(--mono); letter-spacing: .3em; }
 
 @media (max-width: 720px) {
+  html { font-size: 100%; }
   body { font-size: 16px; }
   .hero { grid-template-columns: 1fr; gap: 10px; }
   .hero-art { order: -1; width: 150px; }
