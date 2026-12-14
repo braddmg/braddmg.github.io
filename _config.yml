@@ -27,7 +27,7 @@ navigation:
   - {url: "/scripts/",       es: "cd /scripts",       en: "cd /scripts"}
   - {url: "/publicaciones/", es: "cd /publicaciones", en: "cd /publications"}
   - {url: "/clases/",        es: "cd /clases",        en: "cd /teaching"}
-  - {url: "/contacto/",      es: "cd /contacto",      en: "cd /contact"}
+  - {url: "/contacto/",      es: "-- help",      en: "-- help"}
 
 defaults:
   - scope: {path: "", type: "posts"}
