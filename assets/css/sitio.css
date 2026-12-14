@@ -7,7 +7,7 @@
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --radius: 8px;
-  --max: 1060px;
+  --max: 1180px;
 }
 [data-theme="dark"] {
   --bg: #16191f; --bg2: #1e2229; --bg3: #262b34;
@@ -28,7 +28,7 @@ html[data-lang="es"] [lang="en"]:not(html),
 html[data-lang="en"] [lang="es"]:not(html) { display: none !important; }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; font-size: 106.25%; }  /* 17px: escala todo lo que usa rem */
+html { scroll-behavior: smooth; font-size: 118.75%; }  /* 19px: escala todo lo que usa rem */
 body {
   margin: 0; background: var(--bg); color: var(--fg);
   font: 1.04rem/1.7 var(--sans); -webkit-font-smoothing: antialiased;
@@ -49,14 +49,14 @@ h3 { font-size: 1.1rem; margin: 1.8rem 0 .6rem; }
 
 /* ---- Franja ADN ---- */
 .dna-strip {
-  height: 4px;
-  background: repeating-linear-gradient(90deg,
-    var(--a) 0 24px, var(--t) 24px 48px, var(--g) 48px 72px, var(--c) 72px 96px);
-  background-size: 96px 4px;
-  animation: slide 6s linear infinite;
+  overflow: hidden; white-space: nowrap;
+  font: 700 .72rem/1 var(--mono); letter-spacing: .3em;
+  padding: 6px 0; background: var(--bg2); border-bottom: 1px solid var(--border);
+  user-select: none;
 }
-@keyframes slide { to { background-position: 96px 0; } }
-@media (prefers-reduced-motion: reduce) { .dna-strip, .cursor { animation: none !important; } }
+.dna-strip .pista { display: inline-block; animation: slide 90s linear infinite; }
+@keyframes slide { to { transform: translateX(-33.3333%); } }
+@media (prefers-reduced-motion: reduce) { .dna-strip .pista, .cursor { animation: none !important; } }
 
 /* ---- Encabezado ---- */
 .site-header { border-bottom: 1px solid var(--border); margin-bottom: 2.5rem; }
@@ -86,7 +86,7 @@ h3 { font-size: 1.1rem; margin: 1.8rem 0 .6rem; }
 .icon { width: 1.05em; height: 1.05em; vertical-align: -.15em; }
 
 /* ---- Hero ---- */
-.hero { display: grid; grid-template-columns: 1fr 280px; gap: 34px; align-items: center; margin-bottom: 2.2rem; }
+.hero { display: grid; grid-template-columns: 1fr 320px; gap: 34px; align-items: center; margin-bottom: 2.2rem; }
 .hero .kicker { font: 500 .85rem var(--mono); color: var(--accent); margin: 0 0 .4rem; }
 .hero h1 { font-size: 2.2rem; margin-bottom: .4rem; }
 .hero .role { color: var(--muted); font-size: 1.02rem; margin: 0 0 1rem; }

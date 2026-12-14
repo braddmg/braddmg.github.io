@@ -5,7 +5,7 @@ tags: [snakemake, filogenia]
 description: "Automatizar árboles filogenéticos con un flujo de Snakemake."
 ---
 
-En la práctica de árboles filogenéticos corrimos los comandos uno por uno, para un solo archivo. En la vida real casi nunca es así: lo usual es tener muchos genomas, hacer lo mismo con cada uno y al final juntar los resultados.
+En la práctica de [árboles filogenéticos]({{ "/Arboles-filogeneticos/" | relative_url }}) corrimos los comandos uno por uno, para un solo archivo. En la vida real casi nunca es así: lo usual es tener muchos genomas, hacer lo mismo con cada uno y al final juntar los resultados.
 
 En esta práctica vamos a hacer un **árbol del gen 16S rRNA** con los 11 genomas de la práctica de [filogenómica]({{ "/Filogenomica-en-Anvio/" | relative_url }}) (5 de *Vibrio harveyi*, 5 de *V. campbellii* y el grupo externo, *Aliivibrio fischeri*), y vamos a automatizar todo con [Snakemake](https://snakemake.readthedocs.io/):
 1. **Extraer el 16S** de la base de datos de anvi'o de cada genoma.
