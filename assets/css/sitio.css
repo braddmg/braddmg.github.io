@@ -47,16 +47,7 @@ h3 { font-size: 1.1rem; margin: 1.8rem 0 .6rem; }
 .content h3::before { content: "### "; color: var(--muted); }
 ::selection { background: var(--accent); color: var(--bg); }
 
-/* ---- Franja ADN ---- */
-.dna-strip {
-  overflow: hidden; white-space: nowrap;
-  font: 700 .72rem/1 var(--mono); letter-spacing: .3em;
-  padding: 6px 0; background: var(--bg2); border-bottom: 1px solid var(--border);
-  user-select: none;
-}
-.dna-strip .pista { display: inline-block; animation: slide 90s linear infinite; }
-@keyframes slide { to { transform: translateX(-33.3333%); } }
-@media (prefers-reduced-motion: reduce) { .dna-strip .pista, .cursor { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none !important; } }
 
 /* ---- Encabezado ---- */
 .site-header { border-bottom: 1px solid var(--border); margin-bottom: 2.5rem; }
@@ -126,6 +117,7 @@ h3 { font-size: 1.1rem; margin: 1.8rem 0 .6rem; }
 .card h3 { margin: .2rem 0 .4rem; font-size: 1rem; }
 .card p { margin: 0; color: var(--muted); font-size: .93rem; line-height: 1.55; }
 .card .emoji { font-size: 1.4rem; }
+.icon-emoji { width: 1.15em; height: 1.15em; vertical-align: -.2em; }  /* ícono dibujado del tamaño de un emoji */
 .card.bar-a { --bar: var(--a); } .card.bar-t { --bar: var(--t); } .card.bar-g { --bar: var(--g); } .card.bar-c { --bar: var(--c); }
 
 /* ---- Lista de tutoriales ---- */
