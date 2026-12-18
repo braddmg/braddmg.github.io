@@ -1,6 +1,6 @@
 ---
 title: "Control de calidad y ensamblaje"
-emoji: "🧪"
+emoji: "🧬"
 tags: [ensamblaje, calidad]
 description: "Control de calidad de lecturas y ensamblaje de genomas bacterianos."
 ---
