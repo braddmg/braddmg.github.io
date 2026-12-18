@@ -1,6 +1,6 @@
 ---
 title: "Pangenómica"
-emoji: "🧩"
+emoji: "⚭"
 permalink: "/Pangenomica/"
 tags: [pangenómica, anvio]
 description: "Pangenoma de genomas de Vibrio con Anvi'o."
