@@ -1,6 +1,6 @@
 ---
 title: "Anotación de genomas"
-emoji: "🏷️"
+emoji: "✍"
 permalink: "/Anotacion-de-genomas/"
 tags: [anotación]
 description: "Anotación funcional de genomas procariotas."
