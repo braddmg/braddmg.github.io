@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="page-header">
+    <p class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+      {%- assign words = content | strip_html | number_of_words -%}
+      <span> · {{ words | divided_by: 200 | plus: 1 }} min</span>
+    </p>
+    <h1>{% if page.emoji %}<span class="emoji">{{ page.emoji }}</span> {% endif %}{{ page.title }}</h1>
+    {%- if page.description -%}<p class="lead">{{ page.description }}</p>{%- endif -%}
+  </header>
+
+  <div class="content">
+    {{ content }}
+  </div>
+
+  <hr>
+  <p><a href="{{ "/blog/" | relative_url }}">← <span lang="es">Todas las entradas</span><span lang="en">All posts</span></a></p>
+</article>
