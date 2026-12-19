@@ -33,7 +33,7 @@ navigation:
   - {url: "/scripts/",       es: "cd /scripts",       en: "cd /scripts"}
   - {url: "/publicaciones/", es: "cd /publicaciones", en: "cd /publications"}
   - {url: "/clases/",        es: "cd /clases",        en: "cd /teaching"}
-  - {url: "/blog/",          es: "cd /blog",          en: "cd /blog"}  
+  - {url: "/blog/",          es: "cd /blogs",          en: "cd /blogs"}  
   - {url: "/contacto/",      es: "-- help",      en: "-- help"}
 
 defaults:
