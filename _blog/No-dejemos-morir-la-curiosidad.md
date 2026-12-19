@@ -36,4 +36,4 @@ No obstante, para generar nuevas ideas que ayuden a rellenar esas brechas cient�
 
 ---
 
-*PD: no se utilizó IA para este texto. Tal vez en el futuro sea más relevante especificar el no uso que el uso de la IA?*
+*PD: no se utilizó IA para este texto. Tal vez en el futuro sea más relevante especificar el "no uso" que el "uso" de la IA?*
