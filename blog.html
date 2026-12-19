@@ -1,0 +1,24 @@
+---
+title: "Blog"
+title_es: "Blog"
+title_en: "Blog"
+subtitle_es: "Un poco de lo que pienso :)."
+subtitle_en: "A."
+permalink: /blog/
+---
+{%- assign entradas = site.blog | sort: "date" | reverse -%}
+
+{%- if entradas.size == 0 -%}
+<p><span lang="es">Todavía no hay entradas.</span><span lang="en">No posts yet.</span></p>
+{%- else -%}
+<ul class="post-list">
+  {%- for entrada in entradas -%}
+  <li class="post-item">
+    <span class="emoji">{{ entrada.emoji | default: "✍️" }}</span>
+    <a class="title" href="{{ entrada.url | relative_url }}">{{ entrada.title }}</a>
+    <time datetime="{{ entrada.date | date_to_xmlschema }}">{{ entrada.date | date: "%Y-%m-%d" }}</time>
+    {%- if entrada.description -%}<p class="desc">{{ entrada.description }}</p>{%- endif -%}
+  </li>
+  {%- endfor -%}
+</ul>
+{%- endif -%}
