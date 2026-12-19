@@ -21,17 +21,26 @@ linkedin: "https://www.linkedin.com/in/bradd-mendoza-0893a8164/"
 
 images_base: "https://raw.githubusercontent.com/braddmg/images/main/"
 foto: "/assets/img/foto.jpg"
+
+collections:                                    
+  blog:                                         
+    output: true                                
+    permalink: /blog/:title/    
+
 # Menú:
 navigation:
   - {url: "/",               es: "cd /home",          en: "cd /home"}
   - {url: "/scripts/",       es: "cd /scripts",       en: "cd /scripts"}
   - {url: "/publicaciones/", es: "cd /publicaciones", en: "cd /publications"}
   - {url: "/clases/",        es: "cd /clases",        en: "cd /teaching"}
+  - {url: "/blog/",          es: "cd /blog",          en: "cd /blog"}  
   - {url: "/contacto/",      es: "-- help",      en: "-- help"}
 
 defaults:
   - scope: {path: "", type: "posts"}
     values: {layout: "post"}
+  - scope: {path: "", type: "blog"}            
+    values: {layout: "blog"}      
   - scope: {path: ""}
     values: {layout: "page"}
 
